@@ -33,6 +33,18 @@
     textarea{min-height:90px;resize:vertical}
     .payment-info{background:var(--light);padding:12px;border-radius:9px;font-size:14px;line-height:1.7}
     footer{text-align:center;color:var(--muted);font-size:13px;padding:18px}
+    .contact-item{margin:10px 0;line-height:1.9}
+    .contact-icon{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;color:white;font-size:12px;font-weight:800;margin-right:5px;vertical-align:middle}
+    .wa-icon{background:#25D366}.imo-icon{background:#168BDF}.fb-icon{background:#1877F2}.map-icon{background:#D94B3D}
+    .contact-link{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+    .faq-section{margin-top:32px}
+    .faq-list{display:grid;gap:11px}
+    .faq-item{background:white;border:1px solid #e1e9e1;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #1b482008}
+    .faq-question{width:100%;padding:15px 16px;background:white;border:0;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:12px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;line-height:1.6}
+    .faq-plus{color:#1685db;font-size:25px;font-weight:700;flex-shrink:0;transition:transform .2s}
+    .faq-answer{display:none;padding:0 16px 16px;color:var(--muted);line-height:1.8;font-size:14px}
+    .faq-item.active .faq-answer{display:block}
+    .faq-item.active .faq-plus{transform:rotate(45deg)}
   </style>
 </head>
 <body>
@@ -40,8 +52,10 @@
     <h1 class="brand">কলিকাতা হারবাল সেন্টার</h1>
     <p>আমাদের পণ্যগুলো দেখুন এবং অর্ডার করতে নিচের ফর্ম পূরণ করুন।</p>
   </header>
+
   <main>
     <p class="intro">স্বাগতম! নিচে বর্তমানে তালিকাভুক্ত পণ্যগুলো দেখুন। পণ্যের উপাদান, ব্যবহারবিধি ও প্রযোজ্য সতর্কতা সম্পর্কে নিশ্চিত তথ্য জেনে তারপর সিদ্ধান্ত নিন।</p>
+
     <h2>আমাদের পণ্য</h2>
     <section class="grid" aria-label="পণ্যের তালিকা">
       <article class="card">
@@ -126,17 +140,99 @@
       <p class="note">গুরুত্বপূর্ণ: এই ফর্ম আপনার তথ্য সরাসরি কোনো ডেটাবেসে জমা করে না। WhatsApp-এ তৈরি হওয়া মেসেজটি আপনাকে নিজে Send করতে হবে।</p>
     </section>
 
-    <section class="contact">
+    <section class="contact" id="contact">
       <h2>যোগাযোগ</h2>
-      WhatsApp: <a href="https://wa.me/8801874452993">01874452993</a><br>
-      বিকল্প নম্বর: <a href="tel:+8801818344011">01818344011</a>
+      <div class="contact-item">
+        <strong>অফিসের ঠিকানা:</strong><br>
+        আমিরাবাদ, ব্যাংক এশিয়ার পাশে, স্কুল রোডের ১০০ গজ ভিতরে, মনোয়ারা টাওয়ারের দ্বিতীয় তলা, আমিরাবাদ, লোহাগাড়া, চট্টগ্রাম, বাংলাদেশ।
+      </div>
+      <div class="contact-item">
+        <a class="contact-link" href="https://maps.app.goo.gl/p3CGUdAfyRi5etXaA" target="_blank" rel="noopener">
+          <span class="contact-icon map-icon">MAP</span>
+          Google Maps-এ অফিসের লোকেশন দেখুন
+        </a>
+      </div>
+      <div class="contact-item">
+        <strong>ফোন ও WhatsApp:</strong><br>
+        <a class="contact-link" href="https://wa.me/8801874452993" target="_blank" rel="noopener">
+          <span class="contact-icon wa-icon">WA</span>01874452993
+        </a>
+      </div>
+      <div class="contact-item">
+        <strong>বিকল্প নম্বর:</strong><br>
+        <a href="tel:+8801818344011">01818344011</a>
+      </div>
+      <div class="contact-item">
+        <strong>IMO:</strong><br>
+        <a class="contact-link" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAADBgr5ji94mMnVnV3ILL35FgSLJCRWmaXqjMSHW552Uq" target="_blank" rel="noopener">
+          <span class="contact-icon imo-icon">imo</span>IMO-তে যোগাযোগ করুন
+        </a>
+      </div>
+      <div class="contact-item">
+        <strong>Facebook পেজ:</strong><br>
+        <a class="contact-link" href="https://www.facebook.com/share/1LhdAHNiLG/" target="_blank" rel="noopener">
+          <span class="contact-icon fb-icon">f</span>আমাদের Facebook পেজ দেখুন
+        </a>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <h2>সাধারণ জিজ্ঞাসা (FAQ)</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>১. কলিকাতা হারবাল কী?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">কলিকাতা হারবাল একটি ভেষজ-নির্ভর ব্র্যান্ড, যা গ্রাহকদের জন্য অরিজিনাল, নিরাপদ ও বিশ্বস্ত হারবাল পণ্য সরবরাহ করে।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>২. কলিকাতা হারবাল কি অফিসিয়াল প্রতিষ্ঠান?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">হ্যাঁ, এটি কলিকাতা হারবালের অফিসিয়াল ওয়েবসাইট, যেখানে সঠিক ও যাচাইকৃত তথ্য প্রদান করা হয়।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>৩. নকল পেজ থেকে কীভাবে বাঁচবেন?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">সবসময় অফিসিয়াল ওয়েবসাইট ও যাচাইকৃত যোগাযোগ মাধ্যম ব্যবহার করুন এবং সন্দেহজনক সোর্স এড়িয়ে চলুন।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>৪. পণ্য অরিজিনাল কিনা বুঝবেন কীভাবে?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">হ্যাঁ, আমরা অনুমোদিত ও বিশ্বস্ত সোর্স থেকে পণ্য সংগ্রহ করি, যাতে গ্রাহক সঠিক ও অরিজিনাল হারবাল পণ্য পান।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>৫. কীভাবে অর্ডার করবেন?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">আমাদের অফিসিয়াল ওয়েবসাইট, ফেসবুক পেজ এবং অনুমোদিত এজেন্টদের মাধ্যমে পণ্য সংগ্রহ করতে পারবেন।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>৬. ডেলিভারি কীভাবে হয়?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">বাংলাদেশের যেকোনো জেলায় কুরিয়ার সার্ভিসের মাধ্যমে আপনার ঠিকানায় ডেলিভারি দেওয়া হয়।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>৭. ডেলিভারি চার্জ কত?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">লোকেশন ও কুরিয়ার সার্ভিস অনুযায়ী ডেলিভারি চার্জ নির্ধারিত হয়। অর্ডার করার সময় আপনাকে জানিয়ে দেওয়া হবে।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>৮. পণ্য নকল হলে কী করবেন?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">অফিসিয়াল সোর্স থেকে কিনলে নকল হওয়ার সম্ভাবনা নেই। প্যাকেজিং, ব্যাচ নম্বর ও হোলোগ্রাম দেখে যাচাই করতে পারবেন।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>৯. পণ্য ব্যবহারে সতর্কতা কী?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">সব পণ্যই প্রাকৃতিক উপাদান–ভিত্তিক। তবে যেকোনো পণ্য ব্যবহারের ক্ষেত্রে নিজের শারীরিক অবস্থা বিবেচনা করে ব্যবহার করা উচিত।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>১০. কোন বয়স থেকে পণ্য ব্যবহার করা যাবে?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">বেশিরভাগ হারবাল পণ্য প্রাপ্তবয়স্কদের জন্য উপযোগী। শিশু, গর্ভবতী নারী বা জটিল রোগী হলে ব্যবহার করার আগে বিশেষজ্ঞের পরামর্শ নেওয়া উচিত।</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false"><span>১১. কাস্টমার সাপোর্ট কীভাবে পাবেন?</span><span class="faq-plus">+</span></button>
+          <div class="faq-answer">আপনি আমাদের ওয়েবসাইটের Contact Page, WhatsApp নম্বর বা ফেসবুক পেজের মাধ্যমে কাস্টমার সাপোর্ট পাবেন।</div>
+        </div>
+      </div>
     </section>
   </main>
+
   <footer>© কলিকাতা হারবাল সেন্টার</footer>
 
   <script>
     const payment = document.getElementById('payment');
     const paymentInfo = document.getElementById('paymentInfo');
+
     payment.addEventListener('change', function () {
       const v = payment.value;
       if (v.startsWith('বিকাশ')) {
@@ -160,28 +256,28 @@
       const method = payment.value;
       const trx = document.getElementById('trx').value.trim() || 'দেওয়া হয়নি';
       const extra = document.getElementById('extra').value.trim() || 'নেই';
+
       const message =
-        'নতুন অর্ডার%0A' +
-        'নাম: ' + name + '%0A' +
-        'মোবাইল: ' + phone + '%0A' +
-        'ঠিকানা: ' + address + '%0A' +
-        'পণ্য: ' + product + '%0A' +
-        'পরিমাণ: ' + quantity + '%0A' +
-        'পেমেন্ট পদ্ধতি: ' + method + '%0A' +
-        'TrxID: ' + trx + '%0A' +
-        'অতিরিক্ত তথ্য: ' + extra;
-      window.location.href = 'https://wa.me/8801874452993?text=' + encodeURIComponent(
-        'নতুন অর্ডার\nনাম: ' + name +
+        'নতুন অর্ডার\n' +
+        'নাম: ' + name +
         '\nমোবাইল: ' + phone +
         '\nঠিকানা: ' + address +
         '\nপণ্য: ' + product +
         '\nপরিমাণ: ' + quantity +
         '\nপেমেন্ট পদ্ধতি: ' + method +
         '\nTrxID: ' + trx +
-        '\nঅতিরিক্ত তথ্য: ' + extra
-      );
+        '\nঅতিরিক্ত তথ্য: ' + extra;
+
+      window.location.href = 'https://wa.me/8801874452993?text=' + encodeURIComponent(message);
+    });
+
+    document.querySelectorAll('.faq-question').forEach(function(button) {
+      button.addEventListener('click', function() {
+        const item = button.closest('.faq-item');
+        const isOpen = item.classList.toggle('active');
+        button.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
     });
   </script>
 </body>
-  </html>
-  
+</html>
